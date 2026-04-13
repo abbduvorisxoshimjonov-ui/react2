@@ -1,0 +1,32 @@
+.title a{
+    text-decoration: none;
+     color: #2F2F2F;
+}
+.ota{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 170px;
+    padding-right: 130px;
+    padding-top: 30px;
+    flex-wrap: wrap;
+}
+.title{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+   
+}
+.box{
+    align-items: center;
+    display: flex;
+    gap: 8px;
+}
+.btn{
+    color: white;
+    background-color: #E92129;
+    border: none;
+    width: 130px;
+    height: 40px;
+    border-radius: 12px;
+}

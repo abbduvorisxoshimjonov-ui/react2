@@ -1,0 +1,13 @@
+.mentor_imges{
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+    /* margin: auto;
+    justify-content: center;
+    gap: 30px;
+    align-items: center; */
+}
+.men_img{
+    width: 150px;
+    height: 80px;
+}

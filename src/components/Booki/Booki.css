@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.boki_text{
+    font-size:60px;
+    color: #FFFFFF;
+}
+.inp1{
+    width: 400px;
+    height: 35px;
+    padding-left: 10px;
+    border: 2px solid #FFFFFF;
+    background-color: #191919;
+}
+.inp2{
+    width: 400px;
+    height: 130px;
+    border: 2px solid #FFFFFF;
+    background-color: #191919;
+    padding-bottom: 80px;
+    padding-left: 10px;
+}
+.boki_box{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.boki_title{
+    display: flex;
+    justify-content: space-around;
+    background-color: #191919;
+    max-width: 100%;
+    width: auto;
+    height :480px;
+    padding-top: 100px;
+    flex-wrap: wrap;
+}
+.boki_sizi{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.boki_p{
+    color: #FFFFFF;
+}
+.boki_btn{
+    width: 130px;
+    height: 40px;
+    margin: auto;
+    color: white;
+    background-color: #E4252C;
+    border: none;
+}

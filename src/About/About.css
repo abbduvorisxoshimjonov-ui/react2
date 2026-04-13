@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.text2{
+    font-size: 60px;
+}
+.text_p{
+    font-size: 25px;
+}
+.boxes{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.texts{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.main_img{
+    width: 80px;
+}
+.main_con{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}

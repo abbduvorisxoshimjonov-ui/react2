@@ -1,0 +1,48 @@
+.text1_text{
+    font-size: 60px;
+}
+.text1_btn{
+    background-color: #e92129;
+  color: white;
+  width: 140px;
+  height: 40px;
+  border-radius: 12px;
+  border: none;
+}
+.text1_imges{
+    width: 70px;
+}
+.text1_title{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 200px;
+    align-items: center;
+}
+.sect{
+    display: flex;
+    gap: 20px;
+    box-shadow: 2px 2px 2px 2px rgb(197, 188, 188);
+    width: 550px;
+    height: 300px;
+    padding-top: 20px;
+    justify-content: center;
+}
+.TITLEE{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.text1_texts{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.sec_h1{
+    color: #E4252C;
+}
+.text1__images{
+    display: flex;
+ justify-content: end;
+ margin-right: 120px;
+}

@@ -1,0 +1,38 @@
+.port_h1 {
+  font-size: 70px;
+}
+.port_text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: start;
+}
+.port_btn {
+  background-color: #e92129;
+  color: white;
+  width: 140px;
+  height: 40px;
+  border-radius: 12px;
+  border: none;
+}
+.port_img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+}
+.port_title {
+  display: flex;
+  align-items: center;
+  margin-top: 130px;
+  justify-content: space-around;
+}
+.port_images {
+  display: flex;
+  margin: auto;
+  justify-content: end;
+}
+.porto_imges {
+ display: flex;
+ justify-content: end;
+ margin-right: 110px;
+}

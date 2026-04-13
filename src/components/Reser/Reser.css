@@ -1,0 +1,16 @@
+.reser_text{
+    font-size: 20px;
+    color: white;
+}
+.reser_title{
+    background-color: #E4252C;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.reser_img{
+   gap: 20px;
+   display: flex;
+}

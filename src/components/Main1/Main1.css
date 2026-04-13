@@ -1,0 +1,41 @@
+.main_h11{
+    font-size: 55px;
+    text-align: center;
+    margin-top: 50px;
+    color: #E92129;
+    background-color: black;
+    height: 320px;
+    padding-top: 50px;
+
+    position: relative;
+    z-index: 1;
+}
+.main_images{
+   width: 40px;
+   padding-top: 10px;
+}
+.sec{
+  box-shadow: 0px 2px 5px 0px #7b7373; 
+  width: 250px;
+  height: 200px;
+  text-align: center;
+  background-color: white;
+  
+}
+.tex{
+    padding-top: 15px;
+}
+.tex2{
+    padding-top: 10px;
+    color: #525252;
+}
+.sec_box{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px;
+    justify-content: center;
+
+    margin-top: -100px; 
+    position: relative;
+    z-index: 2;
+}
